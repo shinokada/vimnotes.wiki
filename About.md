@@ -1,0 +1,1 @@
+![sample image](images/vimnote1.png)
