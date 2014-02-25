@@ -46,6 +46,9 @@
 ### [[☰|7.-Files.md]] 7. Files.md
 0. [[Files|7.1.-Files]]
 0. [[Working With Multiple Files|7.2.-Working-With-Multiple-Files]]
+0. [[Argument List|7.3.-Argument-List]]
+0. [[Manage Hidden Buffers|7.4.-Manage-Hidden-Buffers]]
+0. [[Running Commands On The Argument List|7.5.-Running-Commands-On-The-Argument-List]]
 
 ### [[☰|8.-Register.md]] 8. Register.md
 0. [[Register And Paste|8.1.-Register-And-Paste]]
@@ -55,3 +58,5 @@
 0. [[Compound Command|9.1.-Compound-Command]]
 0. [[Cursor|9.2.-Cursor]]
 0. [[Operator Plus Motion|9.3.-Operator-Plus-Motion]]
+0. [[Jump Using CTRL O and CTRL L|9.4.-Jump-Using-CTRL-O-and-CTRL-L]]
+0. [[Navigate Within A Very Long Line|9.5.-Navigate-Within-A-Very-Long-Line]]
