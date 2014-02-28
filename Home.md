@@ -43,7 +43,7 @@
 0. [[Buffer List And Argument List|6.1.-Buffer-List-And-Argument-List]]
 0. [[Buffer|6.2.-Buffer]]
 
-### [[☰|7.-Files.md]] 7. Files.md
+### [[☰|7.-Manage-Multiple-Files.md]] 7. Manage-Multiple-Files.md
 0. [[Files|7.1.-Files]]
 0. [[Working With Multiple Files|7.2.-Working-With-Multiple-Files]]
 0. [[Argument List|7.3.-Argument-List]]
