@@ -6,3 +6,4 @@
 0. [[Argument List|7.3.-Argument-List]]
 0. [[Manage Hidden Buffers|7.4.-Manage-Hidden-Buffers]]
 0. [[Running Commands On The Argument List|7.5.-Running-Commands-On-The-Argument-List]]
+0. [[Split Windows|7.6.-Split-Windows]]
