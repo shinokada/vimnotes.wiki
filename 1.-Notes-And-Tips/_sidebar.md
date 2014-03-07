@@ -5,3 +5,4 @@
 0. [[Vim Notes|1.2.-Vim-Notes]]
 0. [[Vim Tips|1.3.-Vim-Tips]]
 0. [[Vimtips Clone|1.4.-Vimtips-Clone]]
+0. [[Vim for Words|1.5.-Vim-for-Words]]
