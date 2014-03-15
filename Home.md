@@ -7,16 +7,8 @@
 0. [[Vim for Words|1.5.-Vim-for-Words]]
 0. [[Vim for Words Example|1.6.-Vim-for-Words-Example]]
 
-### [[☰|10.-Searching.md]] 10. Searching.md
-0. [[Grep|10.1.-Grep]]
-
-### [[☰|11.-Macro.md]] 11. Macro.md
-0. [[Macro|11.1.-Macro]]
-
 ### [[☰|2.-Plugins.md]] 2. Plugins.md
 0. [[NERDTree|2.1.-NERDTree]]
-0. [[Vim Instant Markdown|2.10.-Vim-Instant-Markdown]]
-0. [[Vim Online Thesaurus|2.11.-Vim-Online-Thesaurus]]
 0. [[Neobundle|2.2.-Neobundle]]
 0. [[Star Wars Intro|2.3.-Star-Wars-Intro]]
 0. [[Twitvim|2.4.-Twitvim]]
@@ -25,6 +17,8 @@
 0. [[Notesvim|2.7.-Notesvim]]
 0. [[Unimpaired|2.8.-Unimpaired]]
 0. [[Vim Fugitive|2.9.-Vim-Fugitive]]
+0. [[Vim Instant Markdown|2.10.-Vim-Instant-Markdown]]
+0. [[Vim Online Thesaurus|2.11.-Vim-Online-Thesaurus]]
 
 ### [[☰|3.-Modes.md]] 3. Modes.md
 0. [[Command Line Mode|3.1.-Command-Line-Mode]]
@@ -52,6 +46,7 @@
 0. [[Manage Hidden Buffers|7.4.-Manage-Hidden-Buffers]]
 0. [[Running Commands On The Argument List|7.5.-Running-Commands-On-The-Argument-List]]
 0. [[Split Windows|7.6.-Split-Windows]]
+0. [[Tab Pages|7.7.-Tab-Pages]] ⚑
 
 ### [[☰|8.-Register.md]] 8. Register.md
 0. [[Register And Paste|8.1.-Register-And-Paste]]
@@ -63,3 +58,9 @@
 0. [[Operator Plus Motion|9.3.-Operator-Plus-Motion]]
 0. [[Jump Using CTRL O and CTRL L|9.4.-Jump-Using-CTRL-O-and-CTRL-L]]
 0. [[Navigate Within A Very Long Line|9.5.-Navigate-Within-A-Very-Long-Line]]
+
+### [[☰|10.-Searching.md]] 10. Searching.md
+0. [[Grep|10.1.-Grep]]
+
+### [[☰|11.-Macro.md]] 11. Macro.md
+0. [[Macro|11.1.-Macro]]
