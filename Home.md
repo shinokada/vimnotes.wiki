@@ -6,6 +6,7 @@
 0. [[Vimtips Clone|1.4.-Vimtips-Clone]]
 0. [[Vim for Words|1.5.-Vim-for-Words]]
 0. [[Vim for Words Example|1.6.-Vim-for-Words-Example]]
+0. [[Colorscheme|1.7.-Colorscheme]]
 
 ### [[☰|2.-Plugins.md]] 2. Plugins.md
 0. [[NERDTree|2.1.-NERDTree]]
