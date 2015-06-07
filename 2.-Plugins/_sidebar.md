@@ -12,3 +12,4 @@
 0. [[Vim Fugitive|2.9.-Vim-Fugitive]]
 0. [[Vim Instant Markdown|2.10.-Vim-Instant-Markdown]]
 0. [[Vim Online Thesaurus|2.11.-Vim-Online-Thesaurus]]
+0. [[Neobundle|2.12.-Neobundle]]
