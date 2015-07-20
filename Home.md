@@ -8,8 +8,25 @@
 0. [[Vim for Words Example|1.6.-Vim-for-Words-Example]]
 0. [[Colorscheme|1.7.-Colorscheme]]
 
+### [[☰|10.-Searching.md]] 10. Searching.md
+0. [[Grep|10.1.-Grep]]
+
+### [[☰|11.-Macro.md]] 11. Macro.md
+0. [[Macro|11.1.-Macro]]
+
+### [[☰|12.-Editting.md]] 12. Editting.md
+0. [[Join|12.1.-Join]]
+0. [[Folding|12.2.-Folding]]
+
+### [[☰|13.-Vimdiff.md]] 13. Vimdiff.md
+0. [[Vimdiff with git|13.1.-Vimdiff-with-git]]
+0. [[vimdiff two files|13.2.-vimdiff-two-files]]
+
 ### [[☰|2.-Plugins.md]] 2. Plugins.md
 0. [[NERDTree|2.1.-NERDTree]]
+0. [[Vim Instant Markdown|2.10.-Vim-Instant-Markdown]]
+0. [[Vim Online Thesaurus|2.11.-Vim-Online-Thesaurus]]
+0. [[Neobundle|2.12.-Neobundle]]
 0. [[Neobundle|2.2.-Neobundle]]
 0. [[Star Wars Intro|2.3.-Star-Wars-Intro]]
 0. [[Twitvim|2.4.-Twitvim]]
@@ -18,9 +35,6 @@
 0. [[Notesvim|2.7.-Notesvim]]
 0. [[Unimpaired|2.8.-Unimpaired]]
 0. [[Vim Fugitive|2.9.-Vim-Fugitive]]
-0. [[Vim Instant Markdown|2.10.-Vim-Instant-Markdown]]
-0. [[Vim Online Thesaurus|2.11.-Vim-Online-Thesaurus]]
-0. [[Neobundle|2.12.-Neobundle]]
 
 ### [[☰|3.-Modes.md]] 3. Modes.md
 0. [[Command Line Mode|3.1.-Command-Line-Mode]]
@@ -61,17 +75,3 @@
 0. [[Jump Using CTRL O and CTRL L|9.4.-Jump-Using-CTRL-O-and-CTRL-L]]
 0. [[Navigate Within A Very Long Line|9.5.-Navigate-Within-A-Very-Long-Line]]
 0. [[Command r|9.6.-Command-r]]
-
-### [[☰|10.-Searching.md]] 10. Searching.md
-0. [[Grep|10.1.-Grep]]
-
-### [[☰|11.-Macro.md]] 11. Macro.md
-0. [[Macro|11.1.-Macro]]
-
-### [[☰|12.-Editting.md]] 12. Editting.md
-0. [[Join|12.1.-Join]]
-0. [[Folding|12.2.-Folding]]
-
-### [[☰|13.-Vimdiff.md]] 13. Vimdiff.md
-0. [[Vimdiff with git|13.1.-Vimdiff-with-git]]
-0. [[vimdiff two files|13.2.-vimdiff-two-files]]
