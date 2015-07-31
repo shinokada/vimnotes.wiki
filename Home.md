@@ -1,12 +1,11 @@
 
 ### [[☰|1.-Notes-And-Tips.md]] 1. Notes-And-Tips.md
-0. [[Practical Vim Notes|1.1.-Practical-Vim-Notes]]
+0. [[Colorscheme|1.1.-Colorscheme]]
 0. [[Vim Notes|1.2.-Vim-Notes]]
 0. [[Vim Tips|1.3.-Vim-Tips]]
 0. [[Vimtips Clone|1.4.-Vimtips-Clone]]
 0. [[Vim for Words|1.5.-Vim-for-Words]]
 0. [[Vim for Words Example|1.6.-Vim-for-Words-Example]]
-0. [[Colorscheme|1.7.-Colorscheme]]
 
 ### [[☰|10.-Searching.md]] 10. Searching.md
 0. [[Grep|10.1.-Grep]]
@@ -21,6 +20,10 @@
 ### [[☰|13.-Vimdiff.md]] 13. Vimdiff.md
 0. [[Vimdiff with git|13.1.-Vimdiff-with-git]]
 0. [[vimdiff two files|13.2.-vimdiff-two-files]]
+
+### [[☰|14.-Practical-Vim.md]] 14. Practical-Vim.md
+0. [[Practical Vim Notes|14.1.-Practical-Vim-Notes]]
+0. [[Insert Mode|14.2.-Insert-Mode]]
 
 ### [[☰|2.-Plugins.md]] 2. Plugins.md
 0. [[NERDTree|2.1.-NERDTree]]
