@@ -24,6 +24,7 @@
 ### [[☰|14.-Practical-Vim.md]] 14. Practical-Vim.md
 0. [[Practical Vim Notes|14.1.-Practical-Vim-Notes]]
 0. [[Insert Mode|14.2.-Insert-Mode]]
+0. [[Visual Mode|14.3.-Visual-Mode]]
 
 ### [[☰|2.-Plugins.md]] 2. Plugins.md
 0. [[NERDTree|2.1.-NERDTree]]
@@ -69,7 +70,6 @@
 
 ### [[☰|8.-Register.md]] 8. Register.md
 0. [[Register And Paste|8.1.-Register-And-Paste]]
-0. [[Register|8.2.-Register]]
 
 ### [[☰|9.-Getting-Around.md]] 9. Getting-Around.md
 0. [[Compound Command|9.1.-Compound-Command]]
