@@ -25,6 +25,7 @@
 0. [[Practical Vim Notes|14.1.-Practical-Vim-Notes]]
 0. [[Insert Mode|14.2.-Insert-Mode]]
 0. [[Visual Mode|14.3.-Visual-Mode]]
+0. [[Command Line Mode|14.4-Command-Line-Mode]]
 
 ### [[☰|2.-Plugins.md]] 2. Plugins.md
 0. [[NERDTree|2.1.-NERDTree]]
