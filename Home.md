@@ -36,6 +36,8 @@
 0. [[Vim Instant Markdown|2.10.-Vim-Instant-Markdown]]
 0. [[Vim Online Thesaurus|2.11.-Vim-Online-Thesaurus]]
 0. [[Neobundle|2.12.-Neobundle]]
+0. [[Unite vim|2.13.-Unite-vim]]
+0. [[Command T|2.14.-Command-T]]
 0. [[Neobundle|2.2.-Neobundle]]
 0. [[Star Wars Intro|2.3.-Star-Wars-Intro]]
 0. [[Twitvim|2.4.-Twitvim]]
