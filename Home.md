@@ -73,7 +73,7 @@
 0. [[Manage Hidden Buffers|7.4.-Manage-Hidden-Buffers]]
 0. [[Running Commands On The Argument List|7.5.-Running-Commands-On-The-Argument-List]]
 0. [[Split Windows|7.6.-Split-Windows]]
-0. [[Tab Pages|7.7.-Tab-Pages]] ⚑
+0. [[Tab Pages|7.7.-Tab-Pages]]
 
 ### [[☰|8.-Register.md]] 8. Register.md
 0. [[Register And Paste|8.1.-Register-And-Paste]]
