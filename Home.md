@@ -6,6 +6,7 @@
 0. [[Vimtips Clone|1.4.-Vimtips-Clone]]
 0. [[Vim for Words|1.5.-Vim-for-Words]]
 0. [[Vim for Words Example|1.6.-Vim-for-Words-Example]]
+0. [[Using shell|1.7.-Using-shell]]
 
 ### [[☰|10.-Searching.md]] 10. Searching.md
 0. [[Grep|10.1.-Grep]]
